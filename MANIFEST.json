@@ -1,0 +1,307 @@
+[
+  {
+    "path": ".env.example",
+    "bytes": 250,
+    "sha256": "9b25837e150ba841bd1e587a2911983c82457d18ff94d85a8ceb12a1b86b4853"
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 240,
+    "sha256": "d568f95f7dbbba85f3f86af8b4f5a9143a8e405c432c533087365fcae8c2e711"
+  },
+  {
+    "path": "DATABASE_DESIGN.md",
+    "bytes": 14776,
+    "sha256": "bf28a02f94db3af1f501837e9c68fc624286c04cecd6e40a2c78ade6da2c07e3"
+  },
+  {
+    "path": "README.md",
+    "bytes": 3871,
+    "sha256": "62bc114dc200f7f8a771adcc190434819e211b33902a55db6000b17ff1efb436"
+  },
+  {
+    "path": "UPLOAD_CHECKLIST.md",
+    "bytes": 852,
+    "sha256": "00045a4ca1c5259cc812395d41fa6fd93b8483abbe5b32e83551faa6acbb6267"
+  },
+  {
+    "path": "bun.lock",
+    "bytes": 140292,
+    "sha256": "f853a3b2f0fb116be97d00e21a92a4b0fe699a5c4fd0ddb02f22cfa996997d94"
+  },
+  {
+    "path": "collection_points.json",
+    "bytes": 9188,
+    "sha256": "1d8adcb9e50c520fc77403066551686ec5275cbe9ebcdcc5b1919d59aff3515d"
+  },
+  {
+    "path": "firebase-applet-config.json.example",
+    "bytes": 266,
+    "sha256": "7664bfa6890caddd9d3f3a688bf817b8018a7dccf520208cce73d4c51a8ef46c"
+  },
+  {
+    "path": "index.css",
+    "bytes": 65,
+    "sha256": "fcea3a32a667a28148cb85bd3a77ff3a37e1d9a326201958765c445cef6b6e5c"
+  },
+  {
+    "path": "index.html",
+    "bytes": 1210,
+    "sha256": "a82ff1a6a1bcf95e322ced0b520ec7748f3c07d75bb6885ba5134386f6e4a54c"
+  },
+  {
+    "path": "metadata.json",
+    "bytes": 394,
+    "sha256": "154c84cdc247f7a3240c6b539770743cb9a4a51c3536f9412ebc12efa9ac307c"
+  },
+  {
+    "path": "package.json",
+    "bytes": 1421,
+    "sha256": "7f24af406a4f19d40278a6876967b461e97b4344cd77fcc1a03ff16031e5cc19"
+  },
+  {
+    "path": "source-files/AboutView.tsx",
+    "bytes": 12203,
+    "sha256": "523ecf765ae8915dc9c5f186c7743cb7e2d56c80494af72cd5cb9faae2438585"
+  },
+  {
+    "path": "source-files/AdminLayout.tsx",
+    "bytes": 15154,
+    "sha256": "e3c7f5e977fd55ee0829909f66c9f1c096fa377a31cf8f6f32502b3777bd3726"
+  },
+  {
+    "path": "source-files/AdminView.tsx",
+    "bytes": 9818,
+    "sha256": "415ae7a14862869a3e1699d3f2b2872bc0f47f2d036112448aebb91d41312673"
+  },
+  {
+    "path": "source-files/AdminWasteAnalyticsChart.tsx",
+    "bytes": 49826,
+    "sha256": "e78dd80cf14cdb369f94ef2b42a2bc6eca4a4dd7a320c7495911c518775418a7"
+  },
+  {
+    "path": "source-files/App.tsx",
+    "bytes": 7504,
+    "sha256": "67600c363462bc23619ebbdc0f0ccc5b1968ee31ccd1621cc0e1760dec42d1f0"
+  },
+  {
+    "path": "source-files/ArticlesManager.tsx",
+    "bytes": 11639,
+    "sha256": "ca675aa8708f14178a83de4b197aca79addf94ca69d624f677ca8cf7cbb11d15"
+  },
+  {
+    "path": "source-files/CategoryBenefitsChart.tsx",
+    "bytes": 20065,
+    "sha256": "ff65f8043d181633d344148fe59686a12f67effe3ac7d723bac110d337d9aa08"
+  },
+  {
+    "path": "source-files/CelebrationBadgeModal.tsx",
+    "bytes": 7400,
+    "sha256": "3a41de2e34a05fafdd2a6eff2b8fdf3c98f06e143619e234c972ea2aaf8a9789"
+  },
+  {
+    "path": "source-files/ChatView.tsx",
+    "bytes": 31556,
+    "sha256": "cd596f093c9aa88dabd61f23590def608f9549f98def6d04b69b579c2c715319"
+  },
+  {
+    "path": "source-files/CollectionPointsManager.tsx",
+    "bytes": 26047,
+    "sha256": "17bb89c971e7508a6e23b93c545a7de0a0f605aa710885d113013e26b10e6484"
+  },
+  {
+    "path": "source-files/CollectionView.tsx",
+    "bytes": 45323,
+    "sha256": "14c22dec8aa6d07a6f9e1377e1ff4903fdd43280eb54b5d5dd41e343166223e6"
+  },
+  {
+    "path": "source-files/DailyHabitsModule.tsx",
+    "bytes": 8675,
+    "sha256": "2a551d953e7d3593710e22d1e9e50fa16854153df85e667779873d3de8198c4e"
+  },
+  {
+    "path": "source-files/EcoBadgeEmblem.tsx",
+    "bytes": 13211,
+    "sha256": "334f0af090bda4a38df88b57773bd2d98113f082fc16cb375a124f3615a92bf1"
+  },
+  {
+    "path": "source-files/EcoCertificateModal.tsx",
+    "bytes": 7877,
+    "sha256": "f4064c2ca697c14513c70e27dab0f075facb8dc3b6f4e940f85ee6b32a219105"
+  },
+  {
+    "path": "source-files/EcoLeaderboard.tsx",
+    "bytes": 69280,
+    "sha256": "4f4fe45656897fef15a5ed7a5507328db1bed8355340e4542c371bf15aea46ec"
+  },
+  {
+    "path": "source-files/FloatingChatWidget.tsx",
+    "bytes": 37891,
+    "sha256": "4d88e5e3a44136399ae40918ce0c9e1263fe88c5ec348a354ee70a1261ecb7ef"
+  },
+  {
+    "path": "source-files/Footer.tsx",
+    "bytes": 5936,
+    "sha256": "4b1d39f1e8f2595b25d0231baeed6e9b8ccbc44024fd20edce7b8877437cf39d"
+  },
+  {
+    "path": "source-files/GlobalImpactLeaderboard.tsx",
+    "bytes": 36832,
+    "sha256": "5b8544e7f9c610b77af2191e4100e13932221adef0063ce7b4c75a58cf4a455d"
+  },
+  {
+    "path": "source-files/Header.tsx",
+    "bytes": 22138,
+    "sha256": "fc54ba5e7aa296469a30dedbfa01c37c25f3f874080218be6f17b5f280ac2177"
+  },
+  {
+    "path": "source-files/HomeView.tsx",
+    "bytes": 23612,
+    "sha256": "d23db8b6b26ab174802f7798755b4dc3f5e32c7f7ed63b441c055177946c2c8e"
+  },
+  {
+    "path": "source-files/IdentifyView.tsx",
+    "bytes": 78469,
+    "sha256": "1af236bd15af6fa3db924901ec55dbbbde8033240c02296edb9cfede8d1d61ac"
+  },
+  {
+    "path": "source-files/ImpactView.tsx",
+    "bytes": 81295,
+    "sha256": "603f1480fb517c3797e9397da3517c881aaea37e7c926825f6410f5c91d80159"
+  },
+  {
+    "path": "source-files/InAppToast.tsx",
+    "bytes": 2707,
+    "sha256": "bf01be066304800c01809ccf5dabc9624dd581e0ad8cbce9d87a06bfb813e7b3"
+  },
+  {
+    "path": "source-files/KnowledgeView.tsx",
+    "bytes": 39504,
+    "sha256": "10a5fc8001074c793b8d73e9222c9c8da331fb5d9a72587d9be6c51ecda3e4b1"
+  },
+  {
+    "path": "source-files/LoginView.tsx",
+    "bytes": 17630,
+    "sha256": "700811b3702fef5516e2feb5e18948131f26eff1aa7010d2958a7d7b0d0aaf5d"
+  },
+  {
+    "path": "source-files/MonthlyImpactChart.tsx",
+    "bytes": 4428,
+    "sha256": "6a6d3e9838c4d51a9ca0762fd98e24dce4d18f2fc7f9287ca68d195d7556754e"
+  },
+  {
+    "path": "source-files/NotificationHub.tsx",
+    "bytes": 5258,
+    "sha256": "3a140adc6f424d816cb3f6d329de3e597402a0a8106e722d0a3a80c79b05f6cc"
+  },
+  {
+    "path": "source-files/QuizManager.tsx",
+    "bytes": 18872,
+    "sha256": "c5013cb4d3afbcb05eca00cef93905fd12867c2bc7c7ed78931e16efd8df9bbf"
+  },
+  {
+    "path": "source-files/QuizView.tsx",
+    "bytes": 20351,
+    "sha256": "f9fb797a7c7976ea5391f863188aa15584fe033b79717aca56b37f4aaa70ae6a"
+  },
+  {
+    "path": "source-files/ReportFeedbackModal.tsx",
+    "bytes": 11787,
+    "sha256": "6cfd7e8ae0da0cfd70b2f7f717942623be05fdca177adcd67eceeca663d66852"
+  },
+  {
+    "path": "source-files/SecurityAuditLogsManager.tsx",
+    "bytes": 16194,
+    "sha256": "422fadd89bb1ab65b47516abbbd16272de8af86ac9b358fb4772c17f9d0f4216"
+  },
+  {
+    "path": "source-files/SystemDashboard.tsx",
+    "bytes": 12911,
+    "sha256": "51bc135679795df59c3bbed0711a36077dc1b26c29f999104859c1640a9e88be"
+  },
+  {
+    "path": "source-files/Typewriter.tsx",
+    "bytes": 1981,
+    "sha256": "f247eb5b02a03c08bb1997ccca31c164002bcff4cf6c2f3671546f4f64cac403"
+  },
+  {
+    "path": "source-files/UserLayout.tsx",
+    "bytes": 1732,
+    "sha256": "03ff1ee3ba79b9a38b263a7afd3d0d67d9c1fa6f4095188d3b20351d95d5178f"
+  },
+  {
+    "path": "source-files/UserProgressView.tsx",
+    "bytes": 90847,
+    "sha256": "633940cbc8c7ae9fda644394de0bf1396e0eadd3a819587d4406192e527d081f"
+  },
+  {
+    "path": "source-files/UserRolesManager.tsx",
+    "bytes": 26711,
+    "sha256": "bc0ee0f5b96a4023362a591141aa94de4ce3c54861e1c587ab1b6ce0e844aab9"
+  },
+  {
+    "path": "source-files/api.ts",
+    "bytes": 2671,
+    "sha256": "174f854d44b04f7f5105e8d95c8f0393ee4d98d04daf4e64089e0ab7ce54a6dd"
+  },
+  {
+    "path": "source-files/celebration.ts",
+    "bytes": 3327,
+    "sha256": "03e93efe3c43c87a47f0cfddea1e1419543612e7d8040228c3274122e5d5a813"
+  },
+  {
+    "path": "source-files/exportPdfReport.ts",
+    "bytes": 11899,
+    "sha256": "a82d714368f586beab06f89e98b022419ffb5d346983c58d342196487fff7263"
+  },
+  {
+    "path": "source-files/firebase.ts",
+    "bytes": 314,
+    "sha256": "cefaf99a77e7fa327adc3b880ed50a6b3470acf28e1826679b57600f357dc8d5"
+  },
+  {
+    "path": "source-files/googleAuth.ts",
+    "bytes": 6500,
+    "sha256": "b52fd88658963cdbb10fa7180cf056b59823bc743d68f8349418567c811a010a"
+  },
+  {
+    "path": "source-files/i18n.tsx",
+    "bytes": 33828,
+    "sha256": "e7c3657adfaa3c5db4ec9b04e0f2f2c6684644434d0934a178d76a2c1f436567"
+  },
+  {
+    "path": "source-files/mockData.ts",
+    "bytes": 37553,
+    "sha256": "39209d45167561ed76de01885502633d3e8981b2e90957ee1a75c4909d4714e3"
+  },
+  {
+    "path": "source-files/onlineLibrariesData.ts",
+    "bytes": 8908,
+    "sha256": "86f4db9e512524a3714d97b97039d492afe3626f94d37f33931e3768d779aa76"
+  },
+  {
+    "path": "source-files/server.ts",
+    "bytes": 101693,
+    "sha256": "abaab2a31c0c1dc52a40d9e8c6964227d7ff0bcbc89b5d724710e112d58189a8"
+  },
+  {
+    "path": "source-files/sheetsService.ts",
+    "bytes": 11522,
+    "sha256": "5a3ef615ec5458dbcc19632a5ed76c66943932cde2110f9ce551986d5f8d9662"
+  },
+  {
+    "path": "source-files/types.ts",
+    "bytes": 2445,
+    "sha256": "77c73d11f4b924ece155161db83fb04eacb8eee7a609061ba0ba8cbb07dac280"
+  },
+  {
+    "path": "tsconfig.json",
+    "bytes": 539,
+    "sha256": "10682d75fa30521deaef2c1ecab56206d7919e3017ea7d746f4fc48d12c229da"
+  },
+  {
+    "path": "vite.config.ts",
+    "bytes": 708,
+    "sha256": "c7b7cc4b3a6b6a08f0a4fb916bb4d4e41804d5767611bce43d4c1ad53a198192"
+  }
+]

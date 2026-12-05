@@ -1,0 +1,12 @@
+{
+  "name": "Remix Remix EcoVision AI",
+  "description": "Ứng dụng trí tuệ nhân tạo trong nhận diện, phân loại rác thải và đánh giá tác động môi trường theo định hướng kinh tế tuần hoàn.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

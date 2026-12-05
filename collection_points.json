@@ -1,0 +1,189 @@
+[
+  {
+    "id": "cp-greenlife-hn",
+    "name": "Điểm Thu Gom Green Life - Hoàn Kiếm",
+    "address": "18 Hàng Quạt, Hàng Gai, Hoàn Kiếm, Hà Nội",
+    "latitude": 21.0319,
+    "longitude": 105.8501,
+    "acceptedMaterials": ["Battery", "E-Waste", "Plastic", "Paper/Cardboard", "Metal"],
+    "phone": "0987 654 321",
+    "openingHours": "08:00 - 17:30 (Thứ 7 & Chủ Nhật hàng tuần)",
+    "description": "Tổ chức hoạt động đổi rác lấy sen đá, sách truyện cũ. Tiếp nhận thu gom đặc biệt các loại pin cũ nguy hại và rác điện tử gia đình."
+  },
+  {
+    "id": "cp-pin-hn",
+    "name": "Điểm Thu Hồi Pin Cũ Đống Đa",
+    "address": "40 Cát Linh, Chợ Dừa, Đống Đa, Hà Nội",
+    "latitude": 21.0294,
+    "longitude": 105.8291,
+    "acceptedMaterials": ["Battery", "E-Waste"],
+    "phone": "0912 345 678",
+    "openingHours": "08:00 - 17:00 (Từ thứ 2 đến thứ 6)",
+    "description": "Điểm chuyên sâu tiếp nhận pin tiểu, pin điện thoại, sạc dự phòng hư hỏng để vận chuyển về nhà máy xử lý chất thải độc hại."
+  },
+  {
+    "id": "cp-bachthao-hn",
+    "name": "Thùng Rác Phân Loại Công Viên Bách Thảo",
+    "address": "1 Hoàng Hoa Thám, Ngọc Hà, Ba Đình, Hà Nội",
+    "latitude": 21.0382,
+    "longitude": 105.8298,
+    "acceptedMaterials": ["Plastic", "Paper/Cardboard", "Metal"],
+    "phone": "024 3823 4567",
+    "openingHours": "06:00 - 21:00 (Mỗi ngày)",
+    "description": "Cụm thùng rác phân loại 3 màu thông minh đặt tại sảnh chính công viên, phục vụ người dân đi dạo và du khách."
+  },
+  {
+    "id": "cp-vnu-hn",
+    "name": "Trạm Xanh Sinh Viên - ĐH Quốc Gia Cầu Giấy",
+    "address": "144 Xuân Thủy, Dịch Vọng Hậu, Cầu Giấy, Hà Nội",
+    "latitude": 21.0368,
+    "longitude": 105.7825,
+    "acceptedMaterials": ["Plastic", "Paper/Cardboard", "Textile", "E-Waste"],
+    "phone": "0936 112 233",
+    "openingHours": "07:00 - 18:00 (Thứ 2 - Thứ 6)",
+    "description": "Mô hình trạm phân loại rác do CLB Môi Trường sinh viên quản lý, có hoạt động quy đổi điểm lấy giáo trình cũ."
+  },
+  {
+    "id": "cp-vincom-hn",
+    "name": "Thùng Phân Loại Rác Vincom Bà Triệu",
+    "address": "191 Bà Triệu, Lê Đại Hành, Hai Bà Trưng, Hà Nội",
+    "latitude": 21.0125,
+    "longitude": 105.8492,
+    "acceptedMaterials": ["Plastic", "Glass", "Metal"],
+    "phone": "024 3974 9999",
+    "openingHours": "09:30 - 22:00 (Mỗi ngày)",
+    "description": "Điểm thu gom sọt rác tái chế đặt tại tầng hầm B1 trung tâm thương mại Vincom Bà Triệu."
+  },
+  {
+    "id": "cp-hotay-hn",
+    "name": "Điểm Thu Gom Rác Điện Tử Hồ Tây",
+    "address": "684 Lạc Long Quân, Nhật Tân, Tây Hồ, Hà Nội",
+    "latitude": 21.0715,
+    "longitude": 105.8152,
+    "acceptedMaterials": ["E-Waste", "Battery", "Metal"],
+    "phone": "0978 445 566",
+    "openingHours": "08:00 - 17:00 (Hàng ngày)",
+    "description": "Trạm tiếp nhận thiết bị điện tử hư hỏng, bo mạch cũ thuộc chương trình Việt Nam Tái Chế."
+  },
+  {
+    "id": "cp-livesmart-hcm",
+    "name": "Trạm Sống Xanh Việt Nam - Quận 1",
+    "address": "120 Trần Hưng Đạo, Phường Phạm Ngũ Lão, Quận 1, TP. Hồ Chí Minh",
+    "latitude": 10.7681,
+    "longitude": 106.6905,
+    "acceptedMaterials": ["Battery", "E-Waste", "Plastic", "Textile", "Glass"],
+    "phone": "028 3838 1234",
+    "openingHours": "07:30 - 19:00 (Hàng ngày)",
+    "description": "Điểm thu gom cố định thuộc chiến dịch thành phố sạch. Có cân rác tính điểm đổi quà tiêu dùng sinh thái thân thiện."
+  },
+  {
+    "id": "cp-tramxanh-hcm",
+    "name": "Trạm Thu Gom Phân Loại Thảo Cầm Viên",
+    "address": "2 Nguyễn Bỉnh Khiêm, Bến Nghé, Quận 1, TP. Hồ Chí Minh",
+    "latitude": 10.7792,
+    "longitude": 106.7053,
+    "acceptedMaterials": ["Plastic", "Paper/Cardboard", "Metal", "Glass"],
+    "phone": "0909 999 888",
+    "openingHours": "07:00 - 18:30 (Hàng ngày)",
+    "description": "Trạm thu gom mô hình giáo dục trực quan đặt cạnh cổng phụ Thảo Cầm Viên, khuyến khích các em nhỏ phân loại chai lọ khi tới tham quan."
+  },
+  {
+    "id": "cp-landmark-hcm",
+    "name": "Thùng Rác Tái Chế Thông Minh Landmark 81",
+    "address": "720A Điện Biên Phủ, Phường 22, Bình Thạnh, TP. Hồ Chí Minh",
+    "latitude": 10.7951,
+    "longitude": 106.7218,
+    "acceptedMaterials": ["Plastic", "Metal", "Paper/Cardboard"],
+    "phone": "028 3939 8888",
+    "openingHours": "08:00 - 22:00 (Mỗi ngày)",
+    "description": "Thùng rác phân loại cảm ứng thông minh tự động ép bẹp chai nhựa PET và lon nhôm đặt tại công viên bờ sông Landmark."
+  },
+  {
+    "id": "cp-lequydon-hcm",
+    "name": "Trạm Thu Gom Giấy & Quần Áo Lê Quý Đôn",
+    "address": "110 Nguyễn Thị Minh Khai, Phường 6, Quận 3, TP. Hồ Chí Minh",
+    "latitude": 10.7788,
+    "longitude": 106.6912,
+    "acceptedMaterials": ["Paper/Cardboard", "Textile"],
+    "phone": "028 3930 4567",
+    "openingHours": "07:00 - 17:30 (Thứ 2 - Thứ 7)",
+    "description": "Trạm quy đổi quần áo cũ sạch sẽ quyên góp cho trẻ em vùng cao và thu gom bìa sách vở cũ tái chế."
+  },
+  {
+    "id": "cp-thaodien-hcm",
+    "name": "Điểm Đổi Rác Tái Chế Thảo Điền",
+    "address": "28 Thảo Điền, Phường Thảo Điền, TP. Thủ Đức, TP. Hồ Chí Minh",
+    "latitude": 10.8035,
+    "longitude": 106.7328,
+    "acceptedMaterials": ["Plastic", "Glass", "E-Waste", "Textile"],
+    "phone": "0918 223 344",
+    "openingHours": "08:00 - 18:00 (Hàng ngày)",
+    "description": "Không gian cộng đồng thân thiện môi trường, tiếp nhận vỏ chai thủy tinh, đồ nhựa dẻo và áo quần cũ."
+  },
+  {
+    "id": "cp-crescent-hcm",
+    "name": "Thùng Phân Loại Rác Công Cộng Crescent Mall",
+    "address": "101 Tôn Dật Tiên, Tân Phú, Quận 7, TP. Hồ Chí Minh",
+    "latitude": 10.7291,
+    "longitude": 106.7182,
+    "acceptedMaterials": ["Plastic", "Battery", "Metal"],
+    "phone": "028 5413 3333",
+    "openingHours": "10:00 - 22:00 (Mỗi ngày)",
+    "description": "Cụm điểm thu gom rác nhựa và hộp thu pin cúc áo gia đình đặt dọc tuyến hồ Bán Nguyệt."
+  },
+  {
+    "id": "cp-ecovn-dn",
+    "name": "Trung Tâm Thu Gom EcoVN - Đà Nẵng",
+    "address": "45 Lê Duẩn, Hải Châu 1, Hải Châu, Đà Nẵng",
+    "latitude": 16.0712,
+    "longitude": 108.2198,
+    "acceptedMaterials": ["Battery", "E-Waste", "Plastic", "Paper/Cardboard", "Metal", "Glass", "Textile"],
+    "phone": "0236 3888 999",
+    "openingHours": "08:00 - 18:00 (Từ thứ 2 đến thứ 7)",
+    "description": "Trạm liên kết của Sở Tài nguyên Môi trường Đà Nẵng, tiếp nhận toàn bộ các dòng rác thải có thể phân loại tái chế."
+  },
+  {
+    "id": "cp-mykhe-dn",
+    "name": "Trạm Phân Loại Rác Bãi Biển Mỹ Khê",
+    "address": "Võ Nguyên Giáp, Phước Mỹ, Sơn Trà, Đà Nẵng",
+    "latitude": 16.0615,
+    "longitude": 108.2462,
+    "acceptedMaterials": ["Plastic", "Metal", "Glass"],
+    "phone": "0236 3987 123",
+    "openingHours": "24/7 (Phục vụ bãi biển)",
+    "description": "Trạm rác bờ biển sạch xanh ngăn chặn chai nhựa và lon nước rơi xuống biển bảo vệ động vật đại dương."
+  },
+  {
+    "id": "cp-pin-dn",
+    "name": "Điểm Thu Gom Pin & Rác Điện Tử Nguyễn Văn Linh",
+    "address": "180 Nguyễn Văn Linh, Vĩnh Trung, Thanh Khê, Đà Nẵng",
+    "latitude": 16.0601,
+    "longitude": 108.2115,
+    "acceptedMaterials": ["Battery", "E-Waste"],
+    "phone": "0905 123 789",
+    "openingHours": "08:00 - 17:30 (Thứ 2 - Thứ 6)",
+    "description": "Hộp thu pin cũ và thiết bị công nghệ hỏng đặt tại trung tâm điện máy Đà Nẵng."
+  },
+  {
+    "id": "cp-ninhkieu-ct",
+    "name": "Sọt Tái Chế Bến Ninh Kiều - Cần Thơ",
+    "address": "Hai Bà Trưng, Tân An, Ninh Kiều, Cần Thơ",
+    "latitude": 10.0325,
+    "longitude": 105.7861,
+    "acceptedMaterials": ["Plastic", "Paper/Cardboard", "Metal", "Glass"],
+    "phone": "0292 3812 345",
+    "openingHours": "06:00 - 22:00 (Hàng ngày)",
+    "description": "Trạm rác mô hình xanh bảo vệ cảnh quan sông nước miền Tây, thu gom nhựa dùng một lần từ du khách."
+  },
+  {
+    "id": "cp-lachong-hp",
+    "name": "Thùng Rác Tái Chế Công Viên Lạc Hồng",
+    "address": "Trần Hưng Đạo, Hoàng Văn Thụ, Hồng Bàng, Hải Phòng",
+    "latitude": 20.8651,
+    "longitude": 106.6832,
+    "acceptedMaterials": ["Plastic", "Paper/Cardboard", "Battery"],
+    "phone": "0225 3842 111",
+    "openingHours": "07:00 - 20:00 (Hàng ngày)",
+    "description": "Cụm thùng rác phân loại khu vực trung tâm thành phố Cảng Hải Phòng."
+  }
+]
